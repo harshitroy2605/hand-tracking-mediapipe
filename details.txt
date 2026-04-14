@@ -1,0 +1,4 @@
+install python
+optional install anaconda and create separate environment for each project
+
+install cvzone (pip install cvzone)
